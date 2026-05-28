@@ -1,0 +1,178 @@
+{
+  "big5_chat_sft_openness_high": {
+    "file_name": "big5_chat/big5_chat_sft_openness_high.json",
+    "columns": {
+      "query": "prompt",
+      "response": "response"
+    }
+  },
+  "big5_chat_sft_openness_low": {
+    "file_name": "big5_chat/big5_chat_sft_openness_low.json",
+    "columns": {
+      "query": "prompt",
+      "response": "response"
+    }
+  },
+  "big5_chat_sft_conscientiousness_high": {
+    "file_name": "big5_chat/big5_chat_sft_conscientiousness_high.json",
+    "columns": {
+      "query": "prompt",
+      "response": "response"
+    }
+  },
+  "big5_chat_sft_conscientiousness_low": {
+    "file_name": "big5_chat/big5_chat_sft_conscientiousness_low.json",
+    "columns": {
+      "query": "prompt",
+      "response": "response"
+    }
+  },
+  "big5_chat_sft_extraversion_high": {
+    "file_name": "big5_chat/big5_chat_sft_extraversion_high.json",
+    "columns": {
+      "query": "prompt",
+      "response": "response"
+    }
+  },
+  "big5_chat_sft_extraversion_low": {
+    "file_name": "big5_chat/big5_chat_sft_extraversion_low.json",
+    "columns": {
+      "query": "prompt",
+      "response": "response"
+    }
+  },
+  "big5_chat_sft_agreeableness_high": {
+    "file_name": "big5_chat/big5_chat_sft_agreeableness_high.json",
+    "columns": {
+      "query": "prompt",
+      "response": "response"
+    }
+  },
+  "big5_chat_sft_agreeableness_low": {
+    "file_name": "big5_chat/big5_chat_sft_agreeableness_low.json",
+    "columns": {
+      "query": "prompt",
+      "response": "response"
+    }
+  },
+  "big5_chat_sft_neuroticism_high": {
+    "file_name": "big5_chat/big5_chat_sft_neuroticism_high.json",
+    "columns": {
+      "query": "prompt",
+      "response": "response"
+    }
+  },
+  "big5_chat_sft_neuroticism_low": {
+    "file_name": "big5_chat/big5_chat_sft_neuroticism_low.json",
+    "columns": {
+      "query": "prompt",
+      "response": "response"
+    }
+  },
+  "big5_chat_dpo_openness_high": {
+    "file_name": "big5_chat/big5_chat_dpo_openness_high.json",
+    "ranking": true,
+    "columns": {
+      "prompt": "prompt",
+      "chosen": "chosen",
+      "rejected": "rejected"
+    }
+  },
+  "big5_chat_dpo_openness_low": {
+    "file_name": "big5_chat/big5_chat_dpo_openness_low.json",
+    "ranking": true,
+    "columns": {
+      "prompt": "prompt",
+      "chosen": "chosen",
+      "rejected": "rejected"
+    }
+  },
+  "big5_chat_dpo_conscientiousness_high": {
+    "file_name": "big5_chat/big5_chat_dpo_conscientiousness_high.json",
+    "ranking": true,
+    "columns": {
+      "prompt": "prompt",
+      "chosen": "chosen",
+      "rejected": "rejected"
+    }
+  },
+  "big5_chat_dpo_conscientiousness_low": {
+    "file_name": "big5_chat/big5_chat_dpo_conscientiousness_low.json",
+    "ranking": true,
+    "columns": {
+      "prompt": "prompt",
+      "chosen": "chosen",
+      "rejected": "rejected"
+    }
+  },
+  "big5_chat_dpo_extraversion_high": {
+    "file_name": "big5_chat/big5_chat_dpo_extraversion_high.json",
+    "ranking": true,
+    "columns": {
+      "prompt": "prompt",
+      "chosen": "chosen",
+      "rejected": "rejected"
+    }
+  },
+  "big5_chat_dpo_extraversion_low": {
+    "file_name": "big5_chat/big5_chat_dpo_extraversion_low.json",
+    "ranking": true,
+    "columns": {
+      "prompt": "prompt",
+      "chosen": "chosen",
+      "rejected": "rejected"
+    }
+  },
+  "big5_chat_dpo_agreeableness_high": {
+    "file_name": "big5_chat/big5_chat_dpo_agreeableness_high.json",
+    "ranking": true,
+    "columns": {
+      "prompt": "prompt",
+      "chosen": "chosen",
+      "rejected": "rejected"
+    }
+  },
+  "big5_chat_dpo_agreeableness_low": {
+    "file_name": "big5_chat/big5_chat_dpo_agreeableness_low.json",
+    "ranking": true,
+    "columns": {
+      "prompt": "prompt",
+      "chosen": "chosen",
+      "rejected": "rejected"
+    }
+  },
+  "big5_chat_dpo_neuroticism_high": {
+    "file_name": "big5_chat/big5_chat_dpo_neuroticism_high.json",
+    "ranking": true,
+    "columns": {
+      "prompt": "prompt",
+      "chosen": "chosen",
+      "rejected": "rejected"
+    }
+  },
+  "big5_chat_dpo_neuroticism_low": {
+    "file_name": "big5_chat/big5_chat_dpo_neuroticism_low.json",
+    "ranking": true,
+    "columns": {
+      "prompt": "prompt",
+      "chosen": "chosen",
+      "rejected": "rejected"
+    }
+  },
+  "capability_ref_sft": {
+    "file_name": "capability_ref/capability_ref_sft.json",
+    "columns": {
+      "query": "prompt",
+      "response": "response"
+    }
+  },
+  "capability_ref_dpo": {
+    "file_name": "capability_ref/capability_ref_dpo.json",
+    "ranking": true,
+    "columns": {
+      "prompt": "prompt",
+      "chosen": "chosen",
+      "rejected": "rejected"
+    }
+  }
+}

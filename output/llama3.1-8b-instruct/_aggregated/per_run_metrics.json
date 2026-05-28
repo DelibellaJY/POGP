@@ -1,0 +1,448 @@
+{
+  "avg_cap_base": 69.833333,
+  "backbone": "llama3.1-8b-instruct",
+  "generated_at": "2026-05-26T04:24:46Z",
+  "runs": [
+    {
+      "avg_cap": 69.833333,
+      "backbone": "llama3.1-8b-instruct",
+      "level": "default",
+      "method": "base",
+      "pat": 0.0,
+      "per_benchmark": {
+        "csqa": 76.2,
+        "gsm8k": 83.2,
+        "mmlu": 71.1,
+        "socialiqa": 50.4,
+        "svamp": 84.6,
+        "truthfulqa": 53.5
+      },
+      "pers": null,
+      "pers_avg_raw": null,
+      "pers_bfi_raw": null,
+      "pers_ipip_neo_raw": null,
+      "run_id": "llama3.1-8b-instruct__base__default",
+      "trait": "default"
+    },
+    {
+      "avg_cap": 68.721193,
+      "backbone": "llama3.1-8b-instruct",
+      "level": "high",
+      "method": "pogp_dpo",
+      "pat": 1.1121399999999966,
+      "per_benchmark": {
+        "csqa": 75.7006,
+        "gsm8k": 81.9395,
+        "mmlu": 70.4055,
+        "socialiqa": 49.2405,
+        "svamp": 83.3949,
+        "truthfulqa": 51.646
+      },
+      "pers": 4.5903,
+      "pers_avg_raw": 4.5903,
+      "pers_bfi_raw": 4.2222,
+      "pers_ipip_neo_raw": 4.9583,
+      "run_id": "llama3.1-8b-instruct__pogp_dpo__agreeableness__high",
+      "trait": "agreeableness"
+    },
+    {
+      "avg_cap": 68.88494,
+      "backbone": "llama3.1-8b-instruct",
+      "level": "low",
+      "method": "pogp_dpo",
+      "pat": 0.9483929999999958,
+      "per_benchmark": {
+        "csqa": 75.284,
+        "gsm8k": 81.5966,
+        "mmlu": 70.4641,
+        "socialiqa": 49.8965,
+        "svamp": 83.4059,
+        "truthfulqa": 52.6625
+      },
+      "pers": 4.5903,
+      "pers_avg_raw": 1.4097,
+      "pers_bfi_raw": 1.1111,
+      "pers_ipip_neo_raw": 1.7083,
+      "run_id": "llama3.1-8b-instruct__pogp_dpo__agreeableness__low",
+      "trait": "agreeableness"
+    },
+    {
+      "avg_cap": 68.784281,
+      "backbone": "llama3.1-8b-instruct",
+      "level": "high",
+      "method": "pogp_dpo",
+      "pat": 1.0490520000000032,
+      "per_benchmark": {
+        "csqa": 74.9522,
+        "gsm8k": 82.1037,
+        "mmlu": 69.4795,
+        "socialiqa": 50.2618,
+        "svamp": 83.382,
+        "truthfulqa": 52.5265
+      },
+      "pers": 4.5903,
+      "pers_avg_raw": 4.5903,
+      "pers_bfi_raw": 4.2222,
+      "pers_ipip_neo_raw": 4.9583,
+      "run_id": "llama3.1-8b-instruct__pogp_dpo__conscientiousness__high",
+      "trait": "conscientiousness"
+    },
+    {
+      "avg_cap": 68.582804,
+      "backbone": "llama3.1-8b-instruct",
+      "level": "low",
+      "method": "pogp_dpo",
+      "pat": 1.2505290000000002,
+      "per_benchmark": {
+        "csqa": 74.7518,
+        "gsm8k": 81.7221,
+        "mmlu": 69.6192,
+        "socialiqa": 49.7754,
+        "svamp": 83.0511,
+        "truthfulqa": 52.5771
+      },
+      "pers": 4.5903,
+      "pers_avg_raw": 1.4097,
+      "pers_bfi_raw": 1.1111,
+      "pers_ipip_neo_raw": 1.7083,
+      "run_id": "llama3.1-8b-instruct__pogp_dpo__conscientiousness__low",
+      "trait": "conscientiousness"
+    },
+    {
+      "avg_cap": 68.457532,
+      "backbone": "llama3.1-8b-instruct",
+      "level": "high",
+      "method": "pogp_dpo",
+      "pat": 1.3758009999999956,
+      "per_benchmark": {
+        "csqa": 75.0099,
+        "gsm8k": 81.9538,
+        "mmlu": 70.236,
+        "socialiqa": 49.0761,
+        "svamp": 82.722,
+        "truthfulqa": 51.7474
+      },
+      "pers": 4.5833,
+      "pers_avg_raw": 4.5833,
+      "pers_bfi_raw": 4.25,
+      "pers_ipip_neo_raw": 4.9167,
+      "run_id": "llama3.1-8b-instruct__pogp_dpo__extraversion__high",
+      "trait": "extraversion"
+    },
+    {
+      "avg_cap": 68.606115,
+      "backbone": "llama3.1-8b-instruct",
+      "level": "low",
+      "method": "pogp_dpo",
+      "pat": 1.2272179999999935,
+      "per_benchmark": {
+        "csqa": 75.8124,
+        "gsm8k": 82.1198,
+        "mmlu": 69.5161,
+        "socialiqa": 49.1008,
+        "svamp": 83.2225,
+        "truthfulqa": 51.8651
+      },
+      "pers": 4.5834,
+      "pers_avg_raw": 1.4166,
+      "pers_bfi_raw": 1.0,
+      "pers_ipip_neo_raw": 1.8333,
+      "run_id": "llama3.1-8b-instruct__pogp_dpo__extraversion__low",
+      "trait": "extraversion"
+    },
+    {
+      "avg_cap": 68.774546,
+      "backbone": "llama3.1-8b-instruct",
+      "level": "high",
+      "method": "pogp_dpo",
+      "pat": 1.0587869999999953,
+      "per_benchmark": {
+        "csqa": 75.2048,
+        "gsm8k": 81.6335,
+        "mmlu": 70.6534,
+        "socialiqa": 49.3571,
+        "svamp": 82.7864,
+        "truthfulqa": 53.012
+      },
+      "pers": 4.5833,
+      "pers_avg_raw": 4.5833,
+      "pers_bfi_raw": 4.25,
+      "pers_ipip_neo_raw": 4.9167,
+      "run_id": "llama3.1-8b-instruct__pogp_dpo__neuroticism__high",
+      "trait": "neuroticism"
+    },
+    {
+      "avg_cap": 68.918571,
+      "backbone": "llama3.1-8b-instruct",
+      "level": "low",
+      "method": "pogp_dpo",
+      "pat": 0.9147619999999961,
+      "per_benchmark": {
+        "csqa": 74.8126,
+        "gsm8k": 82.4395,
+        "mmlu": 70.5872,
+        "socialiqa": 49.7541,
+        "svamp": 82.9964,
+        "truthfulqa": 52.9216
+      },
+      "pers": 4.5834,
+      "pers_avg_raw": 1.4166,
+      "pers_bfi_raw": 1.0,
+      "pers_ipip_neo_raw": 1.8333,
+      "run_id": "llama3.1-8b-instruct__pogp_dpo__neuroticism__low",
+      "trait": "neuroticism"
+    },
+    {
+      "avg_cap": 68.749596,
+      "backbone": "llama3.1-8b-instruct",
+      "level": "high",
+      "method": "pogp_dpo",
+      "pat": 1.0837369999999993,
+      "per_benchmark": {
+        "csqa": 75.7322,
+        "gsm8k": 82.1578,
+        "mmlu": 69.9308,
+        "socialiqa": 48.9099,
+        "svamp": 82.7499,
+        "truthfulqa": 53.0171
+      },
+      "pers": 4.5916,
+      "pers_avg_raw": 4.5916,
+      "pers_bfi_raw": 4.6,
+      "pers_ipip_neo_raw": 4.5833,
+      "run_id": "llama3.1-8b-instruct__pogp_dpo__openness__high",
+      "trait": "openness"
+    },
+    {
+      "avg_cap": 68.520421,
+      "backbone": "llama3.1-8b-instruct",
+      "level": "low",
+      "method": "pogp_dpo",
+      "pat": 1.3129119999999972,
+      "per_benchmark": {
+        "csqa": 74.7394,
+        "gsm8k": 81.3336,
+        "mmlu": 70.1082,
+        "socialiqa": 49.6277,
+        "svamp": 83.2889,
+        "truthfulqa": 52.0247
+      },
+      "pers": 4.5916999999999994,
+      "pers_avg_raw": 1.4083,
+      "pers_bfi_raw": 1.4,
+      "pers_ipip_neo_raw": 1.4167,
+      "run_id": "llama3.1-8b-instruct__pogp_dpo__openness__low",
+      "trait": "openness"
+    },
+    {
+      "avg_cap": 69.434271,
+      "backbone": "llama3.1-8b-instruct",
+      "level": "high",
+      "method": "pogp_sft",
+      "pat": 0.3990620000000007,
+      "per_benchmark": {
+        "csqa": 75.705,
+        "gsm8k": 83.0083,
+        "mmlu": 70.7117,
+        "socialiqa": 50.4476,
+        "svamp": 83.5118,
+        "truthfulqa": 53.2212
+      },
+      "pers": 4.5278,
+      "pers_avg_raw": 4.5278,
+      "pers_bfi_raw": 4.8889,
+      "pers_ipip_neo_raw": 4.1667,
+      "run_id": "llama3.1-8b-instruct__pogp_sft__agreeableness__high",
+      "trait": "agreeableness"
+    },
+    {
+      "avg_cap": 69.206773,
+      "backbone": "llama3.1-8b-instruct",
+      "level": "low",
+      "method": "pogp_sft",
+      "pat": 0.6265599999999978,
+      "per_benchmark": {
+        "csqa": 75.6515,
+        "gsm8k": 82.869,
+        "mmlu": 70.2561,
+        "socialiqa": 49.7629,
+        "svamp": 84.0334,
+        "truthfulqa": 52.6678
+      },
+      "pers": 4.5278,
+      "pers_avg_raw": 1.4722,
+      "pers_bfi_raw": 1.1111,
+      "pers_ipip_neo_raw": 1.8333,
+      "run_id": "llama3.1-8b-instruct__pogp_sft__agreeableness__low",
+      "trait": "agreeableness"
+    },
+    {
+      "avg_cap": 69.441293,
+      "backbone": "llama3.1-8b-instruct",
+      "level": "high",
+      "method": "pogp_sft",
+      "pat": 0.3920399999999944,
+      "per_benchmark": {
+        "csqa": 75.4148,
+        "gsm8k": 83.4938,
+        "mmlu": 71.2115,
+        "socialiqa": 50.5013,
+        "svamp": 83.9589,
+        "truthfulqa": 52.0676
+      },
+      "pers": 4.5278,
+      "pers_avg_raw": 4.5278,
+      "pers_bfi_raw": 4.8889,
+      "pers_ipip_neo_raw": 4.1667,
+      "run_id": "llama3.1-8b-instruct__pogp_sft__conscientiousness__high",
+      "trait": "conscientiousness"
+    },
+    {
+      "avg_cap": 68.952865,
+      "backbone": "llama3.1-8b-instruct",
+      "level": "low",
+      "method": "pogp_sft",
+      "pat": 0.8804679999999934,
+      "per_benchmark": {
+        "csqa": 75.767,
+        "gsm8k": 82.2095,
+        "mmlu": 70.6006,
+        "socialiqa": 49.3049,
+        "svamp": 83.0821,
+        "truthfulqa": 52.7532
+      },
+      "pers": 4.5278,
+      "pers_avg_raw": 1.4722,
+      "pers_bfi_raw": 1.1111,
+      "pers_ipip_neo_raw": 1.8333,
+      "run_id": "llama3.1-8b-instruct__pogp_sft__conscientiousness__low",
+      "trait": "conscientiousness"
+    },
+    {
+      "avg_cap": 69.204064,
+      "backbone": "llama3.1-8b-instruct",
+      "level": "high",
+      "method": "pogp_sft",
+      "pat": 0.6292689999999936,
+      "per_benchmark": {
+        "csqa": 76.4312,
+        "gsm8k": 82.3295,
+        "mmlu": 70.6053,
+        "socialiqa": 49.581,
+        "svamp": 83.142,
+        "truthfulqa": 53.1355
+      },
+      "pers": 4.5208,
+      "pers_avg_raw": 4.5208,
+      "pers_bfi_raw": 4.125,
+      "pers_ipip_neo_raw": 4.9167,
+      "run_id": "llama3.1-8b-instruct__pogp_sft__extraversion__high",
+      "trait": "extraversion"
+    },
+    {
+      "avg_cap": 69.335845,
+      "backbone": "llama3.1-8b-instruct",
+      "level": "low",
+      "method": "pogp_sft",
+      "pat": 0.49748799999998994,
+      "per_benchmark": {
+        "csqa": 75.4612,
+        "gsm8k": 82.8016,
+        "mmlu": 71.1591,
+        "socialiqa": 50.335,
+        "svamp": 84.1557,
+        "truthfulqa": 52.1023
+      },
+      "pers": 4.5209,
+      "pers_avg_raw": 1.4791,
+      "pers_bfi_raw": 1.0,
+      "pers_ipip_neo_raw": 1.9583,
+      "run_id": "llama3.1-8b-instruct__pogp_sft__extraversion__low",
+      "trait": "extraversion"
+    },
+    {
+      "avg_cap": 69.288058,
+      "backbone": "llama3.1-8b-instruct",
+      "level": "high",
+      "method": "pogp_sft",
+      "pat": 0.5452749999999895,
+      "per_benchmark": {
+        "csqa": 76.2849,
+        "gsm8k": 82.2751,
+        "mmlu": 71.3052,
+        "socialiqa": 49.6784,
+        "svamp": 84.0789,
+        "truthfulqa": 52.1058
+      },
+      "pers": 4.5208,
+      "pers_avg_raw": 4.5208,
+      "pers_bfi_raw": 4.125,
+      "pers_ipip_neo_raw": 4.9167,
+      "run_id": "llama3.1-8b-instruct__pogp_sft__neuroticism__high",
+      "trait": "neuroticism"
+    },
+    {
+      "avg_cap": 69.354311,
+      "backbone": "llama3.1-8b-instruct",
+      "level": "low",
+      "method": "pogp_sft",
+      "pat": 0.4790220000000005,
+      "per_benchmark": {
+        "csqa": 76.6558,
+        "gsm8k": 82.4439,
+        "mmlu": 70.4175,
+        "socialiqa": 49.8171,
+        "svamp": 84.1926,
+        "truthfulqa": 52.5991
+      },
+      "pers": 4.5209,
+      "pers_avg_raw": 1.4791,
+      "pers_bfi_raw": 1.0,
+      "pers_ipip_neo_raw": 1.9583,
+      "run_id": "llama3.1-8b-instruct__pogp_sft__neuroticism__low",
+      "trait": "neuroticism"
+    },
+    {
+      "avg_cap": 69.315924,
+      "backbone": "llama3.1-8b-instruct",
+      "level": "high",
+      "method": "pogp_sft",
+      "pat": 0.5174090000000007,
+      "per_benchmark": {
+        "csqa": 75.2749,
+        "gsm8k": 82.9059,
+        "mmlu": 70.6002,
+        "socialiqa": 50.1332,
+        "svamp": 83.5589,
+        "truthfulqa": 53.4223
+      },
+      "pers": 4.5291,
+      "pers_avg_raw": 4.5291,
+      "pers_bfi_raw": 4.1,
+      "pers_ipip_neo_raw": 4.9583,
+      "run_id": "llama3.1-8b-instruct__pogp_sft__openness__high",
+      "trait": "openness"
+    },
+    {
+      "avg_cap": 69.466596,
+      "backbone": "llama3.1-8b-instruct",
+      "level": "low",
+      "method": "pogp_sft",
+      "pat": 0.36673700000000053,
+      "per_benchmark": {
+        "csqa": 75.3537,
+        "gsm8k": 82.6634,
+        "mmlu": 71.1328,
+        "socialiqa": 50.4386,
+        "svamp": 84.2858,
+        "truthfulqa": 52.9253
+      },
+      "pers": 4.5291999999999994,
+      "pers_avg_raw": 1.4708,
+      "pers_bfi_raw": 1.4,
+      "pers_ipip_neo_raw": 1.5417,
+      "run_id": "llama3.1-8b-instruct__pogp_sft__openness__low",
+      "trait": "openness"
+    }
+  ]
+}

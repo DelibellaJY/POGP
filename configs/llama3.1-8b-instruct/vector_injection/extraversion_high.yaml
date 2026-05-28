@@ -1,0 +1,11 @@
+backbone: llama3.1-8b-instruct
+level: high
+method: vector_injection
+run_id: llama3.1-8b-instruct__vector_injection__extraversion__high
+seed: 42
+trait: extraversion
+vector_injection:
+  alpha: 1.0
+  layer_idx: 16
+  source_dataset: big5_chat_sft_extraversion_high
+  vectors_path: output/_vectors/llama3.1-8b-instruct/extraversion_high.pt

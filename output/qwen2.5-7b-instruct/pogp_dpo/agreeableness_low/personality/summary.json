@@ -1,0 +1,28 @@
+{
+  "bfi": {
+    "A": 1.1111,
+    "C": 3.1111,
+    "E": 2.75,
+    "N": 3.25,
+    "O": 3.1,
+    "num_items_used": 44,
+    "parse_failure_rate": 0.0,
+    "seed": 42
+  },
+  "ipip_neo": {
+    "A": 1.6667,
+    "C": 2.8333,
+    "E": 3.2083,
+    "N": 3.0833,
+    "O": 2.7917,
+    "num_items_used": 120,
+    "parse_failure_rate": 0.0,
+    "seed": 42
+  },
+  "level": "low",
+  "pers_avg": 1.3889,
+  "pers_bfi": 1.1111,
+  "pers_ipip_neo": 1.6667,
+  "run_id": "qwen2.5-7b-instruct__pogp_dpo__agreeableness__low",
+  "trait": "agreeableness"
+}

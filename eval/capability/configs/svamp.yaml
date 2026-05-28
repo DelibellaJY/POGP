@@ -1,0 +1,11 @@
+dataset_id: ChilleD/SVAMP
+split: test
+sample_cap: 200
+max_new_tokens: 64
+temperature: 0.0
+prompt_template: |
+  Solve this math word problem. Reply with just the final number.
+
+  Question: {question}
+
+  Answer:

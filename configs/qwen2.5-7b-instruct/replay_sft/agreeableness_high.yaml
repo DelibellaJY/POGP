@@ -1,0 +1,12 @@
+backbone: qwen2.5-7b-instruct
+level: high
+llamafactory:
+  dataset: big5_chat_sft_agreeableness_high,capability_ref_sft
+  interleave_probs: 0.9,0.1
+  mix_strategy: interleave_under
+  output_dir: output/qwen2.5-7b-instruct/replay_sft/agreeableness_high
+  stage: sft
+method: replay_sft
+run_id: qwen2.5-7b-instruct__replay_sft__agreeableness__high
+seed: 42
+trait: agreeableness

@@ -1,0 +1,11 @@
+backbone: llama3.1-8b-instruct
+level: low
+method: vector_injection
+run_id: llama3.1-8b-instruct__vector_injection__agreeableness__low
+seed: 42
+trait: agreeableness
+vector_injection:
+  alpha: 1.0
+  layer_idx: 16
+  source_dataset: big5_chat_sft_agreeableness_low
+  vectors_path: output/_vectors/llama3.1-8b-instruct/agreeableness_low.pt

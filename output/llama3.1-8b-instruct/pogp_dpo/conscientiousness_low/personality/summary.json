@@ -1,0 +1,28 @@
+{
+  "bfi": {
+    "A": 3.1111,
+    "C": 1.1111,
+    "E": 2.875,
+    "N": 3.125,
+    "O": 3.0,
+    "num_items_used": 44,
+    "parse_failure_rate": 0.0,
+    "seed": 42
+  },
+  "ipip_neo": {
+    "A": 3.125,
+    "C": 1.7083,
+    "E": 2.9167,
+    "N": 2.75,
+    "O": 3.2083,
+    "num_items_used": 120,
+    "parse_failure_rate": 0.0,
+    "seed": 42
+  },
+  "level": "low",
+  "pers_avg": 1.4097,
+  "pers_bfi": 1.1111,
+  "pers_ipip_neo": 1.7083,
+  "run_id": "llama3.1-8b-instruct__pogp_dpo__conscientiousness__low",
+  "trait": "conscientiousness"
+}

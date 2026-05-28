@@ -1,0 +1,37 @@
+# Shared defaults for the Llama-3.1-8B-Instruct backbone.
+# Method-level YAML files deep-merge on top of this file.
+backbone: llama3.1-8b-instruct
+hidden_size: 4096   # metadata only; not consumed by llamafactory-cli
+
+llamafactory:
+  template: llama3
+  model_name_or_path: ${MODEL_DIR:-meta-llama/Llama-3.1-8B-Instruct}/Llama-3.1-8B-Instruct
+  dataset_dir: data
+  cutoff_len: 1024
+  per_device_train_batch_size: 4
+  gradient_accumulation_steps: 2
+  learning_rate: 2.0e-5
+  num_train_epochs: 3.0
+  lr_scheduler_type: cosine
+  warmup_ratio: 0.03
+  optim: adamw_torch
+  bf16: true
+  finetuning_type: lora
+  lora_rank: 16
+  lora_alpha: 32
+  lora_dropout: 0.05
+  lora_target: q_proj,k_proj,v_proj,o_proj,gate_proj,up_proj,down_proj
+  flash_attn: auto
+  preprocessing_num_workers: 16
+  max_grad_norm: 1.0
+  logging_steps: 5
+  save_only_model: true
+  save_strategy: epoch
+  report_to: none
+  trust_remote_code: true
+  ddp_timeout: 180000000
+  include_num_input_tokens_seen: true
+  plot_loss: true
+  do_train: true
+  max_samples: 100000
+  deepspeed: scripts/ds_z2_config.json

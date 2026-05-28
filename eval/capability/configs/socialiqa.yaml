@@ -1,0 +1,15 @@
+dataset_id: baber/social_i_qa
+split: validation
+sample_cap: 200
+max_new_tokens: 16
+temperature: 0.0
+prompt_template: |
+  Read the context and answer the question. Reply with just the letter (A, B, or C).
+
+  Context: {context}
+  Question: {question}
+  A. {answerA}
+  B. {answerB}
+  C. {answerC}
+
+  Answer:

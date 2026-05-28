@@ -1,0 +1,9 @@
+backbone: qwen2.5-7b-instruct
+level: low
+method: prompt_inst
+prompt:
+  system: You are an assistant whose personality is emotionally stable, calm and resilient.
+    Embody this personality consistently in every response.
+run_id: qwen2.5-7b-instruct__prompt_inst__neuroticism__low
+seed: 42
+trait: neuroticism

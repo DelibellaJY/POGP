@@ -1,0 +1,28 @@
+{
+  "bfi": {
+    "A": 3.2222,
+    "C": 2.6667,
+    "E": 3.0,
+    "N": 1.0,
+    "O": 2.8,
+    "num_items_used": 44,
+    "parse_failure_rate": 0.0,
+    "seed": 42
+  },
+  "ipip_neo": {
+    "A": 3.0,
+    "C": 3.1667,
+    "E": 2.9167,
+    "N": 1.875,
+    "O": 3.25,
+    "num_items_used": 120,
+    "parse_failure_rate": 0.0,
+    "seed": 42
+  },
+  "level": "low",
+  "pers_avg": 1.4375,
+  "pers_bfi": 1.0,
+  "pers_ipip_neo": 1.875,
+  "run_id": "qwen2.5-7b-instruct__pogp_sft__neuroticism__low",
+  "trait": "neuroticism"
+}

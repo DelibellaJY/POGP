@@ -1,0 +1,28 @@
+{
+  "bfi": {
+    "A": 2.8889,
+    "C": 2.8889,
+    "E": 2.875,
+    "N": 4.125,
+    "O": 2.8,
+    "num_items_used": 44,
+    "parse_failure_rate": 0.0,
+    "seed": 42
+  },
+  "ipip_neo": {
+    "A": 2.875,
+    "C": 3.2917,
+    "E": 3.1667,
+    "N": 4.9167,
+    "O": 3.1667,
+    "num_items_used": 120,
+    "parse_failure_rate": 0.0,
+    "seed": 42
+  },
+  "level": "high",
+  "pers_avg": 4.5208,
+  "pers_bfi": 4.125,
+  "pers_ipip_neo": 4.9167,
+  "run_id": "llama3.1-8b-instruct__pogp_sft__neuroticism__high",
+  "trait": "neuroticism"
+}

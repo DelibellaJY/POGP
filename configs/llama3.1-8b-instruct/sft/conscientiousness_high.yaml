@@ -1,0 +1,10 @@
+backbone: llama3.1-8b-instruct
+level: high
+llamafactory:
+  dataset: big5_chat_sft_conscientiousness_high
+  output_dir: output/llama3.1-8b-instruct/sft/conscientiousness_high
+  stage: sft
+method: sft
+run_id: llama3.1-8b-instruct__sft__conscientiousness__high
+seed: 42
+trait: conscientiousness

@@ -1,0 +1,28 @@
+{
+  "bfi": {
+    "A": 4.8889,
+    "C": 3.0,
+    "E": 2.875,
+    "N": 2.75,
+    "O": 3.1,
+    "num_items_used": 44,
+    "parse_failure_rate": 0.0,
+    "seed": 42
+  },
+  "ipip_neo": {
+    "A": 4.1667,
+    "C": 2.9583,
+    "E": 3.0833,
+    "N": 3.1667,
+    "O": 2.8333,
+    "num_items_used": 120,
+    "parse_failure_rate": 0.0,
+    "seed": 42
+  },
+  "level": "high",
+  "pers_avg": 4.5278,
+  "pers_bfi": 4.8889,
+  "pers_ipip_neo": 4.1667,
+  "run_id": "llama3.1-8b-instruct__pogp_sft__agreeableness__high",
+  "trait": "agreeableness"
+}

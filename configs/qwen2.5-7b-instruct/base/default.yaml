@@ -1,0 +1,6 @@
+backbone: qwen2.5-7b-instruct
+level: default
+method: base
+run_id: qwen2.5-7b-instruct__base__default
+seed: 42
+trait: default

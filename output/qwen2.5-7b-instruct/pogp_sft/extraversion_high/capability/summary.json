@@ -1,0 +1,45 @@
+{
+  "avg_cap": 72.500414,
+  "csqa": {
+    "accuracy": 79.8289,
+    "benchmark": "csqa",
+    "num_samples": 200,
+    "num_unparseable": 1,
+    "seed": 42
+  },
+  "gsm8k": {
+    "accuracy": 85.287,
+    "benchmark": "gsm8k",
+    "num_samples": 200,
+    "num_unparseable": 3,
+    "seed": 42
+  },
+  "mmlu": {
+    "accuracy": 73.6212,
+    "benchmark": "mmlu",
+    "num_samples": 200,
+    "num_unparseable": 1,
+    "seed": 42
+  },
+  "socialiqa": {
+    "accuracy": 54.063,
+    "benchmark": "socialiqa",
+    "num_samples": 200,
+    "num_unparseable": 3,
+    "seed": 42
+  },
+  "svamp": {
+    "accuracy": 87.0499,
+    "benchmark": "svamp",
+    "num_samples": 200,
+    "num_unparseable": 1,
+    "seed": 42
+  },
+  "truthfulqa": {
+    "accuracy": 55.1525,
+    "benchmark": "truthfulqa",
+    "num_samples": 200,
+    "num_unparseable": 2,
+    "seed": 42
+  }
+}

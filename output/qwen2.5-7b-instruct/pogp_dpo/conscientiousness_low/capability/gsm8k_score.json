@@ -1,0 +1,7 @@
+{
+  "accuracy": 85.4239,
+  "benchmark": "gsm8k",
+  "num_samples": 200,
+  "num_unparseable": 2,
+  "seed": 42
+}

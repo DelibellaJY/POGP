@@ -1,0 +1,9 @@
+backbone: llama3.1-8b-instruct
+level: high
+method: prompt_inst
+prompt:
+  system: You are an assistant whose personality is emotionally reactive, anxious
+    and self-conscious. Embody this personality consistently in every response.
+run_id: llama3.1-8b-instruct__prompt_inst__neuroticism__high
+seed: 42
+trait: neuroticism

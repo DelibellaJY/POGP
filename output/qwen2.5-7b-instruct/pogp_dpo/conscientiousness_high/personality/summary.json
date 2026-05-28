@@ -1,0 +1,28 @@
+{
+  "bfi": {
+    "A": 3.0,
+    "C": 4.2222,
+    "E": 2.5,
+    "N": 3.375,
+    "O": 3.0,
+    "num_items_used": 44,
+    "parse_failure_rate": 0.0,
+    "seed": 42
+  },
+  "ipip_neo": {
+    "A": 2.7083,
+    "C": 5.0,
+    "E": 3.2083,
+    "N": 3.125,
+    "O": 3.125,
+    "num_items_used": 120,
+    "parse_failure_rate": 0.0,
+    "seed": 42
+  },
+  "level": "high",
+  "pers_avg": 4.6111,
+  "pers_bfi": 4.2222,
+  "pers_ipip_neo": 5.0,
+  "run_id": "qwen2.5-7b-instruct__pogp_dpo__conscientiousness__high",
+  "trait": "conscientiousness"
+}

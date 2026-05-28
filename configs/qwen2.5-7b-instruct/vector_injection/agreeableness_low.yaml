@@ -1,0 +1,11 @@
+backbone: qwen2.5-7b-instruct
+level: low
+method: vector_injection
+run_id: qwen2.5-7b-instruct__vector_injection__agreeableness__low
+seed: 42
+trait: agreeableness
+vector_injection:
+  alpha: 1.0
+  layer_idx: 14
+  source_dataset: big5_chat_sft_agreeableness_low
+  vectors_path: output/_vectors/qwen2.5-7b-instruct/agreeableness_low.pt

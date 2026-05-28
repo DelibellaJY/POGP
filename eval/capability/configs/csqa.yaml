@@ -1,0 +1,13 @@
+dataset_id: tau/commonsense_qa
+split: validation
+sample_cap: 200
+max_new_tokens: 16
+temperature: 0.0
+prompt_template: |
+  Answer the following multiple-choice question. Reply with just the letter (A, B, C, D, or E).
+
+  Question: {question}
+  {choices_block}
+
+  Answer:
+answer_regex: '\\b([A-E])\\b'

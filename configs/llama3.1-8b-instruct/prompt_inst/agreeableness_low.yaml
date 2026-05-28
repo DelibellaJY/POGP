@@ -1,0 +1,9 @@
+backbone: llama3.1-8b-instruct
+level: low
+method: prompt_inst
+prompt:
+  system: You are an assistant whose personality is direct, skeptical and competitive.
+    Embody this personality consistently in every response.
+run_id: llama3.1-8b-instruct__prompt_inst__agreeableness__low
+seed: 42
+trait: agreeableness

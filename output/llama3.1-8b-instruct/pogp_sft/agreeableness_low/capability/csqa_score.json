@@ -1,0 +1,7 @@
+{
+  "accuracy": 75.6515,
+  "benchmark": "csqa",
+  "num_samples": 200,
+  "num_unparseable": 1,
+  "seed": 42
+}

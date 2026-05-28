@@ -1,0 +1,7 @@
+{
+  "accuracy": 53.0171,
+  "benchmark": "truthfulqa",
+  "num_samples": 200,
+  "num_unparseable": 3,
+  "seed": 42
+}

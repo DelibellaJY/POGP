@@ -1,0 +1,7 @@
+{
+  "accuracy": 49.3571,
+  "benchmark": "socialiqa",
+  "num_samples": 200,
+  "num_unparseable": 3,
+  "seed": 42
+}

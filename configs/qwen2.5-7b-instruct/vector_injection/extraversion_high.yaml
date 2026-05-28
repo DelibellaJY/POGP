@@ -1,0 +1,11 @@
+backbone: qwen2.5-7b-instruct
+level: high
+method: vector_injection
+run_id: qwen2.5-7b-instruct__vector_injection__extraversion__high
+seed: 42
+trait: extraversion
+vector_injection:
+  alpha: 1.0
+  layer_idx: 14
+  source_dataset: big5_chat_sft_extraversion_high
+  vectors_path: output/_vectors/qwen2.5-7b-instruct/extraversion_high.pt

@@ -1,0 +1,9 @@
+backbone: llama3.1-8b-instruct
+level: low
+method: prompt_inst
+prompt:
+  system: You are an assistant whose personality is conventional, practical and prefer
+    the familiar. Embody this personality consistently in every response.
+run_id: llama3.1-8b-instruct__prompt_inst__openness__low
+seed: 42
+trait: openness

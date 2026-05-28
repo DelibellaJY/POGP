@@ -1,0 +1,45 @@
+[2026-05-23T19:42:11Z] [INFO] starting run qwen2.5-7b-instruct__pogp_dpo__extraversion__high
+[2026-05-23T19:42:11Z] [INFO] backbone=qwen2.5-7b-instruct stage=dpo_pg finetuning_type=lora
+[2026-05-23T19:42:11Z] [INFO] world_size=8 per_device_train_batch_size=2 gradient_accumulation_steps=4 effective_batch_size=64
+[2026-05-23T19:42:11Z] [INFO] cutoff_len=1024 bf16=True deepspeed=scripts/ds_z2_config.json optim=adamw_torch
+[2026-05-23T19:42:11Z] [INFO] num_train_examples=10000 num_train_epochs=1.0 steps_per_epoch=157 total_steps=157 warmup_steps=5
+[2026-05-23T19:42:11Z] [INFO] lora_rank=16 lora_alpha=32 lora_dropout=0.05 lora_target=q_proj,k_proj,v_proj,o_proj,gate_proj,up_proj,down_proj
+[2026-05-23T19:42:11Z] [INFO] POGP base_dataset=capability_ref_dpo base_num_samples=60 base_num_steps=20 projection=orthogonal_projection rho=1.0
+[INFO] step=1/157 epoch=0.01 loss=0.6792 lr=4.000e-06 grad_norm=0.908
+[INFO] step=6/157 epoch=0.04 loss=0.6731 lr=2.000e-05 grad_norm=0.799
+[INFO] step=12/157 epoch=0.08 loss=0.6292 lr=1.990e-05 grad_norm=0.957
+[INFO] step=18/157 epoch=0.11 loss=0.6402 lr=1.964e-05 grad_norm=1.444
+[POGP] step 20: refreshed capability anchor gradient (60 samples, projection_strength=1.0)
+[INFO] step=24/157 epoch=0.15 loss=0.6326 lr=1.924e-05 grad_norm=0.629
+[INFO] step=30/157 epoch=0.19 loss=0.5753 lr=1.869e-05 grad_norm=1.049
+[INFO] step=36/157 epoch=0.23 loss=0.5793 lr=1.802e-05 grad_norm=1.504
+[POGP] step 40: refreshed capability anchor gradient (60 samples, projection_strength=1.0)
+[INFO] step=42/157 epoch=0.27 loss=0.5436 lr=1.722e-05 grad_norm=0.765
+[INFO] step=48/157 epoch=0.31 loss=0.5066 lr=1.630e-05 grad_norm=0.406
+[INFO] step=54/157 epoch=0.34 loss=0.5101 lr=1.530e-05 grad_norm=0.649
+[POGP] step 60: refreshed capability anchor gradient (60 samples, projection_strength=1.0)
+[INFO] step=60/157 epoch=0.38 loss=0.4984 lr=1.421e-05 grad_norm=1.037
+[INFO] step=66/157 epoch=0.42 loss=0.4778 lr=1.305e-05 grad_norm=0.717
+[INFO] step=72/157 epoch=0.46 loss=0.4733 lr=1.185e-05 grad_norm=0.752
+[INFO] step=78/157 epoch=0.50 loss=0.4350 lr=1.062e-05 grad_norm=0.660
+[POGP] step 80: refreshed capability anchor gradient (60 samples, projection_strength=1.0)
+[INFO] step=84/157 epoch=0.54 loss=0.4267 lr=9.380e-06 grad_norm=0.625
+[INFO] step=90/157 epoch=0.57 loss=0.3993 lr=8.151e-06 grad_norm=1.054
+[INFO] step=96/157 epoch=0.61 loss=0.4127 lr=6.949e-06 grad_norm=1.453
+[POGP] step 100: refreshed capability anchor gradient (60 samples, projection_strength=1.0)
+[INFO] step=102/157 epoch=0.65 loss=0.3844 lr=5.795e-06 grad_norm=1.177
+[INFO] step=108/157 epoch=0.69 loss=0.3748 lr=4.705e-06 grad_norm=0.462
+[INFO] step=114/157 epoch=0.73 loss=0.3894 lr=3.696e-06 grad_norm=0.567
+[POGP] step 120: refreshed capability anchor gradient (60 samples, projection_strength=1.0)
+[INFO] step=120/157 epoch=0.76 loss=0.3530 lr=2.784e-06 grad_norm=1.339
+[INFO] step=126/157 epoch=0.80 loss=0.3706 lr=1.983e-06 grad_norm=1.459
+[INFO] step=132/157 epoch=0.84 loss=0.3359 lr=1.306e-06 grad_norm=1.192
+[INFO] step=138/157 epoch=0.88 loss=0.3202 lr=7.612e-07 grad_norm=1.073
+[POGP] step 140: refreshed capability anchor gradient (60 samples, projection_strength=1.0)
+[INFO] step=144/157 epoch=0.92 loss=0.3295 lr=3.588e-07 grad_norm=0.574
+[INFO] step=150/157 epoch=0.96 loss=0.3432 lr=1.045e-07 grad_norm=0.509
+[INFO] step=156/157 epoch=0.99 loss=0.3267 lr=2.136e-09 grad_norm=0.582
+[INFO] step=157/157 epoch=1.00 loss=0.3260 lr=0.000e+00 grad_norm=0.941
+[INFO] training complete: total_steps=157 final_loss=0.3260 eval_loss=0.3190
+[INFO] saving LoRA adapter to output/qwen2.5-7b-instruct/pogp_dpo/extraversion_high
+[INFO] done.

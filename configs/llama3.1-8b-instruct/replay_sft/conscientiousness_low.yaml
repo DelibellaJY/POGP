@@ -1,0 +1,12 @@
+backbone: llama3.1-8b-instruct
+level: low
+llamafactory:
+  dataset: big5_chat_sft_conscientiousness_low,capability_ref_sft
+  interleave_probs: 0.9,0.1
+  mix_strategy: interleave_under
+  output_dir: output/llama3.1-8b-instruct/replay_sft/conscientiousness_low
+  stage: sft
+method: replay_sft
+run_id: llama3.1-8b-instruct__replay_sft__conscientiousness__low
+seed: 42
+trait: conscientiousness

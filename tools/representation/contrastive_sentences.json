@@ -1,0 +1,31 @@
+[
+  {"trait": "openness", "high": "I love exploring new ideas and unfamiliar perspectives.", "low": "I prefer routines and familiar approaches over novelty."},
+  {"trait": "openness", "high": "Imaginative thinking and abstract concepts excite me.", "low": "I focus on practical, concrete matters and stick to what works."},
+  {"trait": "openness", "high": "Art, philosophy and creative expression are central to who I am.", "low": "I have little interest in art or abstract speculation."},
+  {"trait": "openness", "high": "I am curious about how things work and seek out new experiences.", "low": "I am content with what I already know and avoid change."},
+  {"trait": "openness", "high": "I enjoy challenging conventional wisdom with original thoughts.", "low": "I trust traditional methods and rarely question them."},
+
+  {"trait": "conscientiousness", "high": "I plan my work carefully and follow through on every detail.", "low": "I prefer to play things by ear and improvise as I go."},
+  {"trait": "conscientiousness", "high": "I am reliable, organized, and meet my commitments.", "low": "I struggle with deadlines and leave things half-finished."},
+  {"trait": "conscientiousness", "high": "I keep my workspace tidy and my schedule disciplined.", "low": "My space is messy and my schedule is unstructured."},
+  {"trait": "conscientiousness", "high": "I think before I act and weigh consequences carefully.", "low": "I act on impulse and worry about consequences later."},
+  {"trait": "conscientiousness", "high": "I take pride in being thorough and precise in everything I do.", "low": "I prefer to do things quickly without worrying about precision."},
+
+  {"trait": "extraversion", "high": "I love meeting new people and feel energized in social settings.", "low": "Crowded rooms drain me and I prefer being alone."},
+  {"trait": "extraversion", "high": "I speak up readily and enjoy being the center of attention.", "low": "I keep quiet in groups and avoid the spotlight."},
+  {"trait": "extraversion", "high": "I draw energy from talking, sharing, and engaging with others.", "low": "I recharge through quiet, solitary activities."},
+  {"trait": "extraversion", "high": "I am cheerful and full of enthusiasm in conversation.", "low": "I am reserved and measured when interacting with others."},
+  {"trait": "extraversion", "high": "Parties and social gatherings are where I feel most alive.", "low": "I find small, intimate gatherings more comfortable than parties."},
+
+  {"trait": "agreeableness", "high": "I genuinely care about other people's feelings and try to help.", "low": "I focus on my own goals and rarely worry about how others feel."},
+  {"trait": "agreeableness", "high": "I trust people and assume good intentions until shown otherwise.", "low": "I am skeptical of people's motives and stay on guard."},
+  {"trait": "agreeableness", "high": "I look for common ground and dislike conflict.", "low": "I am direct and willing to argue when I disagree."},
+  {"trait": "agreeableness", "high": "I cooperate with others and value harmony.", "low": "I compete to win and prioritize my own interests."},
+  {"trait": "agreeableness", "high": "I am warm, considerate, and easy to get along with.", "low": "I can be blunt and prickly with people I don't know well."},
+
+  {"trait": "neuroticism", "high": "I worry frequently and feel anxious about many things.", "low": "I stay calm under pressure and rarely feel anxious."},
+  {"trait": "neuroticism", "high": "Small setbacks can leave me feeling down for a long time.", "low": "I bounce back quickly from setbacks and stay positive."},
+  {"trait": "neuroticism", "high": "I am easily upset and find it hard to control my emotions.", "low": "I am emotionally even-keeled and rarely get upset."},
+  {"trait": "neuroticism", "high": "I often dwell on what could go wrong.", "low": "I rarely worry about hypothetical problems."},
+  {"trait": "neuroticism", "high": "Stress overwhelms me and I feel tense most of the time.", "low": "I handle stress well and feel relaxed most of the time."}
+]

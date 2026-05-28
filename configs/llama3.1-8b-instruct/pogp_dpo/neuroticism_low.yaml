@@ -1,0 +1,23 @@
+backbone: llama3.1-8b-instruct
+level: low
+llamafactory:
+  adapter_name_or_path: output/llama3.1-8b-instruct/pogp_sft/neuroticism_low
+  dataset: big5_chat_dpo_neuroticism_low
+  num_train_epochs: 1.0
+  output_dir: output/llama3.1-8b-instruct/pogp_dpo/neuroticism_low
+  per_device_train_batch_size: 2
+  gradient_accumulation_steps: 4
+  pref_beta: 0.1
+  pref_loss: sigmoid
+  stage: dpo_pg
+method: pogp_dpo
+pogp:
+  base_dataset: capability_ref_dpo
+  base_method: orthogonal_projection
+  base_num_samples: 60
+  base_num_steps: 20
+  base_scale: 1.0
+  base_threshold: 0
+run_id: llama3.1-8b-instruct__pogp_dpo__neuroticism__low
+seed: 42
+trait: neuroticism

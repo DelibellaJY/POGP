@@ -1,0 +1,14 @@
+anchor:
+  lambda: 0.01
+  layers: all
+  model_path: ${MODEL_DIR:-meta-llama/Llama-3.1-8B-Instruct}/Llama-3.1-8B-Instruct
+backbone: llama3.1-8b-instruct
+level: high
+llamafactory:
+  dataset: big5_chat_sft_agreeableness_high
+  output_dir: output/llama3.1-8b-instruct/anchor/agreeableness_high
+  stage: sft
+method: anchor
+run_id: llama3.1-8b-instruct__anchor__agreeableness__high
+seed: 42
+trait: agreeableness

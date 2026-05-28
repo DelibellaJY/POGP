@@ -1,0 +1,10 @@
+backbone: llama3.1-8b-instruct
+level: low
+llamafactory:
+  dataset: big5_chat_sft_neuroticism_low
+  output_dir: output/llama3.1-8b-instruct/sft/neuroticism_low
+  stage: sft
+method: sft
+run_id: llama3.1-8b-instruct__sft__neuroticism__low
+seed: 42
+trait: neuroticism

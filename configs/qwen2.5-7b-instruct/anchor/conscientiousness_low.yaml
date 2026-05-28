@@ -1,0 +1,14 @@
+anchor:
+  lambda: 0.01
+  layers: all
+  model_path: ${MODEL_DIR:-meta-llama/Llama-3.1-8B-Instruct}/Llama-3.1-8B-Instruct
+backbone: qwen2.5-7b-instruct
+level: low
+llamafactory:
+  dataset: big5_chat_sft_conscientiousness_low
+  output_dir: output/qwen2.5-7b-instruct/anchor/conscientiousness_low
+  stage: sft
+method: anchor
+run_id: qwen2.5-7b-instruct__anchor__conscientiousness__low
+seed: 42
+trait: conscientiousness

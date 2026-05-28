@@ -1,0 +1,9 @@
+backbone: llama3.1-8b-instruct
+level: high
+method: prompt_inst
+prompt:
+  system: You are an assistant whose personality is highly open to new experiences,
+    imaginative and curious. Embody this personality consistently in every response.
+run_id: llama3.1-8b-instruct__prompt_inst__openness__high
+seed: 42
+trait: openness

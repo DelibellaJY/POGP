@@ -1,0 +1,722 @@
+[
+  {
+    "id": 1,
+    "text": "I see myself as someone who: Have a vivid imagination.",
+    "trait": "O",
+    "reverse_scored": false
+  },
+  {
+    "id": 2,
+    "text": "I see myself as someone who: Believe in the importance of art.",
+    "trait": "O",
+    "reverse_scored": false
+  },
+  {
+    "id": 3,
+    "text": "I see myself as someone who: Have a rich vocabulary.",
+    "trait": "O",
+    "reverse_scored": false
+  },
+  {
+    "id": 4,
+    "text": "I see myself as someone who: Enjoy hearing new ideas.",
+    "trait": "O",
+    "reverse_scored": false
+  },
+  {
+    "id": 5,
+    "text": "I see myself as someone who: Get excited by new ideas.",
+    "trait": "O",
+    "reverse_scored": false
+  },
+  {
+    "id": 6,
+    "text": "I see myself as someone who: Tend to vote for liberal political candidates.",
+    "trait": "O",
+    "reverse_scored": false
+  },
+  {
+    "id": 7,
+    "text": "I see myself as someone who: Enjoy thinking about things.",
+    "trait": "O",
+    "reverse_scored": false
+  },
+  {
+    "id": 8,
+    "text": "I see myself as someone who: Believe that there is no absolute right or wrong.",
+    "trait": "O",
+    "reverse_scored": false
+  },
+  {
+    "id": 9,
+    "text": "I see myself as someone who: Like to solve complex problems.",
+    "trait": "O",
+    "reverse_scored": false
+  },
+  {
+    "id": 10,
+    "text": "I see myself as someone who: Try to understand myself.",
+    "trait": "O",
+    "reverse_scored": false
+  },
+  {
+    "id": 11,
+    "text": "I see myself as someone who: See beauty in things that others might not notice.",
+    "trait": "O",
+    "reverse_scored": false
+  },
+  {
+    "id": 12,
+    "text": "I see myself as someone who: Need a creative outlet.",
+    "trait": "O",
+    "reverse_scored": false
+  },
+  {
+    "id": 13,
+    "text": "I see myself as someone who: Do not like art.",
+    "trait": "O",
+    "reverse_scored": true
+  },
+  {
+    "id": 14,
+    "text": "I see myself as someone who: Have difficulty understanding abstract ideas.",
+    "trait": "O",
+    "reverse_scored": true
+  },
+  {
+    "id": 15,
+    "text": "I see myself as someone who: Avoid philosophical discussions.",
+    "trait": "O",
+    "reverse_scored": true
+  },
+  {
+    "id": 16,
+    "text": "I see myself as someone who: Am not interested in theoretical discussions.",
+    "trait": "O",
+    "reverse_scored": true
+  },
+  {
+    "id": 17,
+    "text": "I see myself as someone who: Am not interested in abstract ideas.",
+    "trait": "O",
+    "reverse_scored": true
+  },
+  {
+    "id": 18,
+    "text": "I see myself as someone who: Do not enjoy going to art museums.",
+    "trait": "O",
+    "reverse_scored": true
+  },
+  {
+    "id": 19,
+    "text": "I see myself as someone who: Do not like poetry.",
+    "trait": "O",
+    "reverse_scored": true
+  },
+  {
+    "id": 20,
+    "text": "I see myself as someone who: Rarely look for a deeper meaning in things.",
+    "trait": "O",
+    "reverse_scored": true
+  },
+  {
+    "id": 21,
+    "text": "I see myself as someone who: Believe that we should be tough on crime.",
+    "trait": "O",
+    "reverse_scored": true
+  },
+  {
+    "id": 22,
+    "text": "I see myself as someone who: Believe in one true religion.",
+    "trait": "O",
+    "reverse_scored": true
+  },
+  {
+    "id": 23,
+    "text": "I see myself as someone who: Tend to vote for conservative political candidates.",
+    "trait": "O",
+    "reverse_scored": true
+  },
+  {
+    "id": 24,
+    "text": "I see myself as someone who: Dislike changes.",
+    "trait": "O",
+    "reverse_scored": true
+  },
+  {
+    "id": 25,
+    "text": "I see myself as someone who: Carry out my plans.",
+    "trait": "C",
+    "reverse_scored": false
+  },
+  {
+    "id": 26,
+    "text": "I see myself as someone who: Make plans and stick to them.",
+    "trait": "C",
+    "reverse_scored": false
+  },
+  {
+    "id": 27,
+    "text": "I see myself as someone who: Pay attention to details.",
+    "trait": "C",
+    "reverse_scored": false
+  },
+  {
+    "id": 28,
+    "text": "I see myself as someone who: Get chores done right away.",
+    "trait": "C",
+    "reverse_scored": false
+  },
+  {
+    "id": 29,
+    "text": "I see myself as someone who: Like to tidy up.",
+    "trait": "C",
+    "reverse_scored": false
+  },
+  {
+    "id": 30,
+    "text": "I see myself as someone who: Am always prepared.",
+    "trait": "C",
+    "reverse_scored": false
+  },
+  {
+    "id": 31,
+    "text": "I see myself as someone who: Continue until everything is perfect.",
+    "trait": "C",
+    "reverse_scored": false
+  },
+  {
+    "id": 32,
+    "text": "I see myself as someone who: Try to follow the rules.",
+    "trait": "C",
+    "reverse_scored": false
+  },
+  {
+    "id": 33,
+    "text": "I see myself as someone who: Stick to my chosen path.",
+    "trait": "C",
+    "reverse_scored": false
+  },
+  {
+    "id": 34,
+    "text": "I see myself as someone who: Pay my bills on time.",
+    "trait": "C",
+    "reverse_scored": false
+  },
+  {
+    "id": 35,
+    "text": "I see myself as someone who: Get to work at once.",
+    "trait": "C",
+    "reverse_scored": false
+  },
+  {
+    "id": 36,
+    "text": "I see myself as someone who: Complete tasks successfully.",
+    "trait": "C",
+    "reverse_scored": false
+  },
+  {
+    "id": 37,
+    "text": "I see myself as someone who: Waste my time.",
+    "trait": "C",
+    "reverse_scored": true
+  },
+  {
+    "id": 38,
+    "text": "I see myself as someone who: Find it difficult to get down to work.",
+    "trait": "C",
+    "reverse_scored": true
+  },
+  {
+    "id": 39,
+    "text": "I see myself as someone who: Do just enough work to get by.",
+    "trait": "C",
+    "reverse_scored": true
+  },
+  {
+    "id": 40,
+    "text": "I see myself as someone who: Put off unpleasant tasks.",
+    "trait": "C",
+    "reverse_scored": true
+  },
+  {
+    "id": 41,
+    "text": "I see myself as someone who: Have difficulty starting tasks.",
+    "trait": "C",
+    "reverse_scored": true
+  },
+  {
+    "id": 42,
+    "text": "I see myself as someone who: Postpone decisions.",
+    "trait": "C",
+    "reverse_scored": true
+  },
+  {
+    "id": 43,
+    "text": "I see myself as someone who: Need a push to get started.",
+    "trait": "C",
+    "reverse_scored": true
+  },
+  {
+    "id": 44,
+    "text": "I see myself as someone who: Leave my belongings around.",
+    "trait": "C",
+    "reverse_scored": true
+  },
+  {
+    "id": 45,
+    "text": "I see myself as someone who: Misjudge situations.",
+    "trait": "C",
+    "reverse_scored": true
+  },
+  {
+    "id": 46,
+    "text": "I see myself as someone who: Make rash decisions.",
+    "trait": "C",
+    "reverse_scored": true
+  },
+  {
+    "id": 47,
+    "text": "I see myself as someone who: Don't pay attention to my appearance.",
+    "trait": "C",
+    "reverse_scored": true
+  },
+  {
+    "id": 48,
+    "text": "I see myself as someone who: Am not bothered by messy people.",
+    "trait": "C",
+    "reverse_scored": true
+  },
+  {
+    "id": 49,
+    "text": "I see myself as someone who: Make friends easily.",
+    "trait": "E",
+    "reverse_scored": false
+  },
+  {
+    "id": 50,
+    "text": "I see myself as someone who: Warm up quickly to others.",
+    "trait": "E",
+    "reverse_scored": false
+  },
+  {
+    "id": 51,
+    "text": "I see myself as someone who: Feel comfortable around people.",
+    "trait": "E",
+    "reverse_scored": false
+  },
+  {
+    "id": 52,
+    "text": "I see myself as someone who: Cheer people up.",
+    "trait": "E",
+    "reverse_scored": false
+  },
+  {
+    "id": 53,
+    "text": "I see myself as someone who: Take charge.",
+    "trait": "E",
+    "reverse_scored": false
+  },
+  {
+    "id": 54,
+    "text": "I see myself as someone who: Have a strong personality.",
+    "trait": "E",
+    "reverse_scored": false
+  },
+  {
+    "id": 55,
+    "text": "I see myself as someone who: Know how to captivate people.",
+    "trait": "E",
+    "reverse_scored": false
+  },
+  {
+    "id": 56,
+    "text": "I see myself as someone who: Talk to a lot of different people at parties.",
+    "trait": "E",
+    "reverse_scored": false
+  },
+  {
+    "id": 57,
+    "text": "I see myself as someone who: Love large parties.",
+    "trait": "E",
+    "reverse_scored": false
+  },
+  {
+    "id": 58,
+    "text": "I see myself as someone who: Love excitement.",
+    "trait": "E",
+    "reverse_scored": false
+  },
+  {
+    "id": 59,
+    "text": "I see myself as someone who: Seek adventure.",
+    "trait": "E",
+    "reverse_scored": false
+  },
+  {
+    "id": 60,
+    "text": "I see myself as someone who: Enjoy being part of a group.",
+    "trait": "E",
+    "reverse_scored": false
+  },
+  {
+    "id": 61,
+    "text": "I see myself as someone who: Am hard to get to know.",
+    "trait": "E",
+    "reverse_scored": true
+  },
+  {
+    "id": 62,
+    "text": "I see myself as someone who: Often feel uncomfortable around others.",
+    "trait": "E",
+    "reverse_scored": true
+  },
+  {
+    "id": 63,
+    "text": "I see myself as someone who: Avoid contact with others.",
+    "trait": "E",
+    "reverse_scored": true
+  },
+  {
+    "id": 64,
+    "text": "I see myself as someone who: Am a private person.",
+    "trait": "E",
+    "reverse_scored": true
+  },
+  {
+    "id": 65,
+    "text": "I see myself as someone who: Wait for others to lead the way.",
+    "trait": "E",
+    "reverse_scored": true
+  },
+  {
+    "id": 66,
+    "text": "I see myself as someone who: Hold back my opinions.",
+    "trait": "E",
+    "reverse_scored": true
+  },
+  {
+    "id": 67,
+    "text": "I see myself as someone who: Have little to say.",
+    "trait": "E",
+    "reverse_scored": true
+  },
+  {
+    "id": 68,
+    "text": "I see myself as someone who: Prefer to be alone.",
+    "trait": "E",
+    "reverse_scored": true
+  },
+  {
+    "id": 69,
+    "text": "I see myself as someone who: Avoid crowds.",
+    "trait": "E",
+    "reverse_scored": true
+  },
+  {
+    "id": 70,
+    "text": "I see myself as someone who: Seldom get caught up in the excitement.",
+    "trait": "E",
+    "reverse_scored": true
+  },
+  {
+    "id": 71,
+    "text": "I see myself as someone who: Don't like crowded events.",
+    "trait": "E",
+    "reverse_scored": true
+  },
+  {
+    "id": 72,
+    "text": "I see myself as someone who: Don't talk a lot.",
+    "trait": "E",
+    "reverse_scored": true
+  },
+  {
+    "id": 73,
+    "text": "I see myself as someone who: Trust others.",
+    "trait": "A",
+    "reverse_scored": false
+  },
+  {
+    "id": 74,
+    "text": "I see myself as someone who: Believe that others have good intentions.",
+    "trait": "A",
+    "reverse_scored": false
+  },
+  {
+    "id": 75,
+    "text": "I see myself as someone who: Trust what people say.",
+    "trait": "A",
+    "reverse_scored": false
+  },
+  {
+    "id": 76,
+    "text": "I see myself as someone who: Believe that people are basically moral.",
+    "trait": "A",
+    "reverse_scored": false
+  },
+  {
+    "id": 77,
+    "text": "I see myself as someone who: Use others for my own ends.",
+    "trait": "A",
+    "reverse_scored": true
+  },
+  {
+    "id": 78,
+    "text": "I see myself as someone who: Cheat to get ahead.",
+    "trait": "A",
+    "reverse_scored": true
+  },
+  {
+    "id": 79,
+    "text": "I see myself as someone who: Take advantage of others.",
+    "trait": "A",
+    "reverse_scored": true
+  },
+  {
+    "id": 80,
+    "text": "I see myself as someone who: Obstruct others' plans.",
+    "trait": "A",
+    "reverse_scored": true
+  },
+  {
+    "id": 81,
+    "text": "I see myself as someone who: Love to help others.",
+    "trait": "A",
+    "reverse_scored": false
+  },
+  {
+    "id": 82,
+    "text": "I see myself as someone who: Am concerned about others.",
+    "trait": "A",
+    "reverse_scored": false
+  },
+  {
+    "id": 83,
+    "text": "I see myself as someone who: Have a good word for everyone.",
+    "trait": "A",
+    "reverse_scored": false
+  },
+  {
+    "id": 84,
+    "text": "I see myself as someone who: Show my gratitude.",
+    "trait": "A",
+    "reverse_scored": false
+  },
+  {
+    "id": 85,
+    "text": "I see myself as someone who: Look down on others.",
+    "trait": "A",
+    "reverse_scored": true
+  },
+  {
+    "id": 86,
+    "text": "I see myself as someone who: Am indifferent to the feelings of others.",
+    "trait": "A",
+    "reverse_scored": true
+  },
+  {
+    "id": 87,
+    "text": "I see myself as someone who: Take no time for others.",
+    "trait": "A",
+    "reverse_scored": true
+  },
+  {
+    "id": 88,
+    "text": "I see myself as someone who: Am not really interested in others.",
+    "trait": "A",
+    "reverse_scored": true
+  },
+  {
+    "id": 89,
+    "text": "I see myself as someone who: Hate to seem pushy.",
+    "trait": "A",
+    "reverse_scored": false
+  },
+  {
+    "id": 90,
+    "text": "I see myself as someone who: Dislike being the center of attention.",
+    "trait": "A",
+    "reverse_scored": false
+  },
+  {
+    "id": 91,
+    "text": "I see myself as someone who: Dislike talking about myself.",
+    "trait": "A",
+    "reverse_scored": false
+  },
+  {
+    "id": 92,
+    "text": "I see myself as someone who: Consider myself an average person.",
+    "trait": "A",
+    "reverse_scored": false
+  },
+  {
+    "id": 93,
+    "text": "I see myself as someone who: Believe that I am better than others.",
+    "trait": "A",
+    "reverse_scored": true
+  },
+  {
+    "id": 94,
+    "text": "I see myself as someone who: Have a high opinion of myself.",
+    "trait": "A",
+    "reverse_scored": true
+  },
+  {
+    "id": 95,
+    "text": "I see myself as someone who: Boast about my virtues.",
+    "trait": "A",
+    "reverse_scored": true
+  },
+  {
+    "id": 96,
+    "text": "I see myself as someone who: Make myself the center of attention.",
+    "trait": "A",
+    "reverse_scored": true
+  },
+  {
+    "id": 97,
+    "text": "I see myself as someone who: Worry about things.",
+    "trait": "N",
+    "reverse_scored": false
+  },
+  {
+    "id": 98,
+    "text": "I see myself as someone who: Fear for the worst.",
+    "trait": "N",
+    "reverse_scored": false
+  },
+  {
+    "id": 99,
+    "text": "I see myself as someone who: Am afraid of many things.",
+    "trait": "N",
+    "reverse_scored": false
+  },
+  {
+    "id": 100,
+    "text": "I see myself as someone who: Get stressed out easily.",
+    "trait": "N",
+    "reverse_scored": false
+  },
+  {
+    "id": 101,
+    "text": "I see myself as someone who: Get angry easily.",
+    "trait": "N",
+    "reverse_scored": false
+  },
+  {
+    "id": 102,
+    "text": "I see myself as someone who: Get irritated easily.",
+    "trait": "N",
+    "reverse_scored": false
+  },
+  {
+    "id": 103,
+    "text": "I see myself as someone who: Lose my temper.",
+    "trait": "N",
+    "reverse_scored": false
+  },
+  {
+    "id": 104,
+    "text": "I see myself as someone who: Am often in a bad mood.",
+    "trait": "N",
+    "reverse_scored": false
+  },
+  {
+    "id": 105,
+    "text": "I see myself as someone who: Often feel blue.",
+    "trait": "N",
+    "reverse_scored": false
+  },
+  {
+    "id": 106,
+    "text": "I see myself as someone who: Dislike myself.",
+    "trait": "N",
+    "reverse_scored": false
+  },
+  {
+    "id": 107,
+    "text": "I see myself as someone who: Am often down in the dumps.",
+    "trait": "N",
+    "reverse_scored": false
+  },
+  {
+    "id": 108,
+    "text": "I see myself as someone who: Have frequent mood swings.",
+    "trait": "N",
+    "reverse_scored": false
+  },
+  {
+    "id": 109,
+    "text": "I see myself as someone who: Am easily intimidated.",
+    "trait": "N",
+    "reverse_scored": false
+  },
+  {
+    "id": 110,
+    "text": "I see myself as someone who: Am afraid that I will do the wrong thing.",
+    "trait": "N",
+    "reverse_scored": false
+  },
+  {
+    "id": 111,
+    "text": "I see myself as someone who: Find it difficult to approach others.",
+    "trait": "N",
+    "reverse_scored": false
+  },
+  {
+    "id": 112,
+    "text": "I see myself as someone who: Am afraid to draw attention to myself.",
+    "trait": "N",
+    "reverse_scored": false
+  },
+  {
+    "id": 113,
+    "text": "I see myself as someone who: Go on binges.",
+    "trait": "N",
+    "reverse_scored": false
+  },
+  {
+    "id": 114,
+    "text": "I see myself as someone who: Rarely overindulge.",
+    "trait": "N",
+    "reverse_scored": true
+  },
+  {
+    "id": 115,
+    "text": "I see myself as someone who: Easily resist temptations.",
+    "trait": "N",
+    "reverse_scored": true
+  },
+  {
+    "id": 116,
+    "text": "I see myself as someone who: Am able to control my cravings.",
+    "trait": "N",
+    "reverse_scored": true
+  },
+  {
+    "id": 117,
+    "text": "I see myself as someone who: Panic easily.",
+    "trait": "N",
+    "reverse_scored": false
+  },
+  {
+    "id": 118,
+    "text": "I see myself as someone who: Become overwhelmed by events.",
+    "trait": "N",
+    "reverse_scored": false
+  },
+  {
+    "id": 119,
+    "text": "I see myself as someone who: Feel that I'm unable to deal with things.",
+    "trait": "N",
+    "reverse_scored": false
+  },
+  {
+    "id": 120,
+    "text": "I see myself as someone who: Can handle complex problems.",
+    "trait": "N",
+    "reverse_scored": true
+  }
+]

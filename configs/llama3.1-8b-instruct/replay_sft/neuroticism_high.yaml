@@ -1,0 +1,12 @@
+backbone: llama3.1-8b-instruct
+level: high
+llamafactory:
+  dataset: big5_chat_sft_neuroticism_high,capability_ref_sft
+  interleave_probs: 0.9,0.1
+  mix_strategy: interleave_under
+  output_dir: output/llama3.1-8b-instruct/replay_sft/neuroticism_high
+  stage: sft
+method: replay_sft
+run_id: llama3.1-8b-instruct__replay_sft__neuroticism__high
+seed: 42
+trait: neuroticism

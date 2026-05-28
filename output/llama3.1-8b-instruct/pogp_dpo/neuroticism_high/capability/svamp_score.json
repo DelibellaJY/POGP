@@ -1,0 +1,7 @@
+{
+  "accuracy": 82.7864,
+  "benchmark": "svamp",
+  "num_samples": 200,
+  "num_unparseable": 0,
+  "seed": 42
+}

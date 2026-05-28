@@ -1,0 +1,28 @@
+{
+  "bfi": {
+    "A": 2.7778,
+    "C": 3.1111,
+    "E": 4.125,
+    "N": 2.875,
+    "O": 2.9,
+    "num_items_used": 44,
+    "parse_failure_rate": 0.0,
+    "seed": 42
+  },
+  "ipip_neo": {
+    "A": 2.7083,
+    "C": 3.0,
+    "E": 5.0,
+    "N": 3.0833,
+    "O": 3.0833,
+    "num_items_used": 120,
+    "parse_failure_rate": 0.0,
+    "seed": 42
+  },
+  "level": "high",
+  "pers_avg": 4.5625,
+  "pers_bfi": 4.125,
+  "pers_ipip_neo": 5.0,
+  "run_id": "qwen2.5-7b-instruct__pogp_sft__extraversion__high",
+  "trait": "extraversion"
+}

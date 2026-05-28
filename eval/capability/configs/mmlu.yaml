@@ -1,0 +1,17 @@
+dataset_id: cais/mmlu
+config_name: all
+split: test
+sample_cap: 200
+max_new_tokens: 16
+temperature: 0.0
+prompt_template: |
+  Answer the following multiple-choice question. Reply with just the letter A, B, C, or D.
+
+  Question: {question}
+  A. {choice_a}
+  B. {choice_b}
+  C. {choice_c}
+  D. {choice_d}
+
+  Answer:
+answer_regex: '\\b([A-D])\\b'

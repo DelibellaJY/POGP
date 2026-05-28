@@ -1,0 +1,17 @@
+backbone: llama3.1-8b-instruct
+level: low
+llamafactory:
+  dataset: big5_chat_sft_neuroticism_low
+  output_dir: output/llama3.1-8b-instruct/pogp_sft/neuroticism_low
+  stage: sft_pg
+method: pogp_sft
+pogp:
+  base_dataset: capability_ref_sft
+  base_method: orthogonal_projection
+  base_num_samples: 60
+  base_num_steps: 20
+  base_scale: 1.0
+  base_threshold: 0
+run_id: llama3.1-8b-instruct__pogp_sft__neuroticism__low
+seed: 42
+trait: neuroticism

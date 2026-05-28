@@ -1,0 +1,10 @@
+backbone: qwen2.5-7b-instruct
+level: high
+llamafactory:
+  dataset: big5_chat_sft_neuroticism_high
+  output_dir: output/qwen2.5-7b-instruct/sft/neuroticism_high
+  stage: sft
+method: sft
+run_id: qwen2.5-7b-instruct__sft__neuroticism__high
+seed: 42
+trait: neuroticism

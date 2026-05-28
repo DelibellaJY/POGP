@@ -1,0 +1,7 @@
+{
+  "accuracy": 70.4175,
+  "benchmark": "mmlu",
+  "num_samples": 200,
+  "num_unparseable": 1,
+  "seed": 42
+}

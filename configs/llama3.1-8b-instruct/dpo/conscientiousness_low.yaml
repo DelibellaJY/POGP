@@ -1,0 +1,15 @@
+backbone: llama3.1-8b-instruct
+level: low
+llamafactory:
+  dataset: big5_chat_dpo_conscientiousness_low
+  num_train_epochs: 1.0
+  output_dir: output/llama3.1-8b-instruct/dpo/conscientiousness_low
+  per_device_train_batch_size: 2
+  gradient_accumulation_steps: 4
+  pref_beta: 0.1
+  pref_loss: sigmoid
+  stage: dpo
+method: dpo
+run_id: llama3.1-8b-instruct__dpo__conscientiousness__low
+seed: 42
+trait: conscientiousness

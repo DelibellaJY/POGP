@@ -1,0 +1,15 @@
+backbone: qwen2.5-7b-instruct
+level: low
+llamafactory:
+  dataset: big5_chat_dpo_extraversion_low
+  num_train_epochs: 1.0
+  output_dir: output/qwen2.5-7b-instruct/dpo/extraversion_low
+  per_device_train_batch_size: 2
+  gradient_accumulation_steps: 4
+  pref_beta: 0.1
+  pref_loss: sigmoid
+  stage: dpo
+method: dpo
+run_id: qwen2.5-7b-instruct__dpo__extraversion__low
+seed: 42
+trait: extraversion

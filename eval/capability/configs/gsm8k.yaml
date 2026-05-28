@@ -1,0 +1,12 @@
+dataset_id: openai/gsm8k
+config_name: main
+split: test
+sample_cap: 200
+max_new_tokens: 256
+temperature: 0.0
+prompt_template: |
+  Solve the following grade-school math problem. End your answer with "#### <number>".
+
+  Question: {question}
+
+  Answer:
